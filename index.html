@@ -1,38 +1,107 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Vanthis – Web design studio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css"></head><body>
-<header><a class="mark" href="#" aria-label="Vanthis"><img src="assets/logo-light.png" alt="Vanthis"></a><a class="btn" href="#" data-go="5">Say hello</a></header>
-<nav class="dots" aria-label="Sections"></nav><div class="cur" id="cur"></div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070a12">
+  <meta name="description" content="Vanthis is an independent digital studio creating distinctive websites for ambitious brands.">
+  <meta property="og:title" content="Vanthis — Digital experiences, made memorable">
+  <meta property="og:description" content="A cinematic digital studio experience. Strategy, design and development for ambitious brands.">
+  <title>Vanthis® — Digital experiences, made memorable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Vanthis home"><img src="assets/logo-light.png" alt=""><span>VANTHIS<sup>®</sup></span></a>
+    <div class="top-meta"><span class="live-dot"></span><span>INDEPENDENT DIGITAL STUDIO</span></div>
+    <a class="top-cta" href="#contact" data-scene="4">Start a project <span>↗</span></a>
+  </header>
 
-<main class="run" id="run"><div class="stage" id="stage">
-<div class="bg b0 on"></div><div class="bg b1"></div><div class="bg b2"></div><div class="bg b3"></div><div class="bg b4"></div><div class="bg b5"></div>
-<canvas id="sky" aria-hidden="true"></canvas>
-<div class="cloud" style="left:3%;top:64%"></div><div class="cloud" style="right:2%;top:20%;animation-duration:60s"></div>
-<div class="grid"><i style="left:8%;top:14%">+</i><i style="left:92%;top:14%">+</i><i style="left:8%;top:88%">+</i><i style="left:92%;top:88%">+</i></div>
-<svg id="ln" aria-hidden="true"><line id="l1" stroke="#fff" stroke-width="1.5"/><rect id="sq" width="12" height="12" fill="#0a3f93" stroke="#fff" stroke-width="1.5"/><circle id="an" r="4" fill="#fff"/></svg>
+  <main class="experience" id="experience">
+    <canvas id="world" aria-label="Interactive three-dimensional Vanthis environment"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="scene-glow" aria-hidden="true"></div>
+    <div class="hud hud-left"><span class="hud-cross">✳</span><span id="hudLabel">CHAPTER 01 / INTRODUCTION</span></div>
+    <div class="hud hud-right"><span>DRAG TO EXPLORE</span><span class="drag-icon">⤢</span></div>
 
-<section class="scene s0 on"><img src="assets/logo-light.png" alt="Vanthis"><h1 class="split">We build websites <em>worth a legend.</em></h1><p class="sub">Vanthis is a web design studio. Move your mouse: the stars listen.</p><a class="btn" href="#" data-go="5">Start a project</a></section>
+    <section class="chapter active" data-chapter="0" aria-labelledby="hero-title">
+      <div class="chapter-inner hero-inner">
+        <p class="eyebrow"><span>01</span> A DIGITAL STUDIO FOR AMBITIOUS BRANDS</p>
+        <h1 id="hero-title">Make your<br>digital world<br><em>matter.</em></h1>
+        <p class="chapter-copy">We turn bold ideas into distinctive digital experiences — designed with intent, built to perform, and made to be remembered.</p>
+        <div class="actions"><button class="btn btn-primary" data-next="1">Explore the studio <span>↗</span></button><button class="btn btn-quiet" data-next="3">See our work <span>↓</span></button></div>
+      </div>
+      <div class="hero-caption"><span>INDEPENDENT BY NATURE.</span><span>SCROLL LESS. EXPERIENCE MORE.</span></div>
+    </section>
 
-<section class="scene s1"><div class="pils" id="pils"><div class="pil" style="--k:.7"></div><div class="pil" style="--k:.9"></div><div class="pil" style="--k:1"></div><div class="pil" style="--k:.8"></div><div class="pil" style="--k:.95"></div></div><h2 class="split">We design <em>it.</em></h2><p class="sub">Layouts, type and motion drawn for your brand. Hover a column, it wobbles.</p></section>
+    <section class="chapter" data-chapter="1" aria-labelledby="services-title">
+      <div class="chapter-inner split-inner">
+        <div class="chapter-number">01 — WHAT WE DO</div>
+        <div class="chapter-main"><p class="eyebrow">THOUGHTFUL FROM THE FIRST PIXEL</p><h2 id="services-title">Built with<br><em>intention.</em></h2><p class="chapter-copy">A great website is more than a pretty screen. It's a clear point of view, a seamless experience and a powerful tool for your business.</p>
+          <div class="service-pills"><span>✳ Brand-led web design</span><span>⌘ Web development</span><span>◈ Digital storefronts</span></div>
+          <button class="btn btn-primary" data-next="2">How we make it happen <span>↗</span></button>
+        </div>
+      </div>
+    </section>
 
-<section class="scene s2"><h2 class="split">We code <em>it.</em></h2><p class="sub">Fast on phones, accessible to everyone, and yours to keep.</p>
-<svg class="cn" viewBox="0 0 400 300" aria-hidden="true"><path pathLength="1" d="M40 40 110 150 200 265 290 150 360 40"/><path pathLength="1" d="M110 150 200 95 290 150"/><circle cx="40" cy="40" r="5"/><circle cx="110" cy="150" r="5"/><circle cx="200" cy="265" r="6"/><circle cx="290" cy="150" r="5"/><circle cx="360" cy="40" r="5"/><circle cx="200" cy="95" r="5"/></svg>
-<div class="glass code"><span class="ln" style="--n:0">site.load()&nbsp;&nbsp;// 0.8s</span><span class="ln" style="--n:1">a11y = "AAA"</span><span class="ln" style="--n:2">mobile.first = true</span><span class="ln" style="--n:3">launch() ✦</span></div></section>
+    <section class="chapter" data-chapter="2" aria-labelledby="process-title">
+      <div class="chapter-inner split-inner">
+        <div class="chapter-number">02 — THE APPROACH</div>
+        <div class="chapter-main"><p class="eyebrow">A CLEAR PATH. A BETTER OUTCOME.</p><h2 id="process-title">From first<br>thought to<br><em>launch.</em></h2>
+          <div class="steps"><div><b>01</b><span><strong>Discover</strong><small>We learn your brand, audience and goals.</small></span></div><div><b>02</b><span><strong>Design</strong><small>We shape the visual direction and experience.</small></span></div><div><b>03</b><span><strong>Build</strong><small>We turn the approved direction into a real website.</small></span></div><div><b>04</b><span><strong>Launch</strong><small>We polish, publish and hand it over to you.</small></span></div></div>
+          <button class="btn btn-primary" data-next="3">Enter the portfolio <span>↗</span></button>
+        </div>
+      </div>
+    </section>
 
-<section class="scene s3"><div class="merge" aria-hidden="true"><div class="mc a"><span>Design</span></div><div class="mc b"><span>Code</span></div><i class="spark">✦</i></div><h2 class="split">We combine <em>it.</em></h2><p class="sub">Design and code built together, so what we draw is exactly what ships.</p></section>
+    <section class="chapter" data-chapter="3" aria-labelledby="work-title">
+      <div class="chapter-inner work-inner">
+        <div class="chapter-number">03 — SELECTED WORK</div>
+        <div class="work-copy"><p class="eyebrow">A LITTLE OF WHAT WE CREATE</p><h2 id="work-title">Made to<br><em>stand out.</em></h2><p class="chapter-copy">A digital storefront for a coffee brand, crafted to bring its atmosphere online.</p>
+          <div class="project-label"><span>01 / HOSPITALITY</span><strong>Qahwa</strong><span>BRAND WEBSITE · 2026</span></div>
+          <div class="actions"><a class="btn btn-primary" href="https://qahwa-cafetria.vercel.app" target="_blank" rel="noopener noreferrer">Explore live project <span>↗</span></a><button class="btn btn-quiet" data-next="4">Build something like this <span>↗</span></button></div>
+        </div>
+        <div class="work-hint"><span class="hint-orbit">↻</span> THE PROJECT IS FLOATING IN THE SCENE. DRAG TO LOOK AROUND.</div>
+      </div>
+    </section>
 
-<section class="scene s4"><h2 class="split">Websites we <em>made.</em></h2><p class="sub">Selected work, with more on the way.</p>
-<div class="works"><a class="work glass" style="--k:0;color:inherit;text-decoration:none" href="https://qahwa-cafetria.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visit Qahwa coffee shop website"><div class="shot"></div><b>Qahwa</b><span>Coffee shop · Visit site ↗</span></a><article class="work glass" style="--k:1"><div class="shot"></div><b>Project name</b><span>Coming soon</span></article><article class="work glass" style="--k:2"><div class="shot"></div><b>Project name</b><span>Coming soon</span></article></div></section>
+    <section class="chapter contact-chapter" data-chapter="4" aria-labelledby="contact-title">
+      <div class="chapter-inner contact-inner">
+        <div class="chapter-number">04 — YOUR TURN</div>
+        <div class="contact-intro"><p class="eyebrow">LET'S MAKE SOMETHING MEANINGFUL</p><h2 id="contact-title">Your idea.<br>Our next<br><em>chapter.</em></h2><p class="chapter-copy">Tell us a little about what you're building. We'll take it from there.</p></div>
+        <form class="contact-form" id="f">
+          <div data-fs-success class="form-success"></div><div data-fs-error class="form-error"></div>
+          <label>Your name<input name="name" placeholder="Your name" required data-fs-field></label><span data-fs-error="name"></span>
+          <label>Email address<input name="email" type="email" placeholder="you@yourbrand.com" required data-fs-field></label><span data-fs-error="email"></span>
+          <label>Project type<select name="project_type" required><option value="" disabled selected>Choose one</option><option>Business website</option><option>E-commerce website</option><option>Landing page</option><option>Portfolio website</option><option>Something else</option></select></label>
+          <label>Tell us about your idea<textarea name="message" rows="2" placeholder="The idea, the goals, the dream..." data-fs-field></textarea></label><span data-fs-error="message"></span>
+          <button class="btn btn-primary submit-btn" type="submit" data-fs-submit-btn>Send project enquiry <span>↗</span></button>
+          <small class="form-note">No pressure. Just the start of a conversation.</small>
+        </form>
+      </div>
+    </section>
 
-<section class="scene s5"><h2 class="split">Say <em>hello.</em></h2>
-<form class="glass form" id="f"><div data-fs-success></div><div data-fs-error></div><input id="n" name="name" placeholder="Your name" required aria-label="Your name" data-fs-field><span data-fs-error="name"></span><input id="e" name="email" type="email" placeholder="Work email" required aria-label="Work email" data-fs-field><span data-fs-error="email"></span><textarea id="m" name="message" rows="3" placeholder="What are we building?" aria-label="Message" data-fs-field></textarea><span data-fs-error="message"></span><button class="btn" type="submit" data-fs-submit-btn>Send to Olympus</button></form></section>
-</div></main>
-<footer>© 2026 Vanthis. Crafted with care.</footer>
+    <nav class="scene-nav" aria-label="Experience chapters">
+      <button class="scene-dot active" data-go="0" aria-label="Introduction"><span>01</span></button>
+      <button class="scene-dot" data-go="1" aria-label="Services"><span>02</span></button>
+      <button class="scene-dot" data-go="2" aria-label="Process"><span>03</span></button>
+      <button class="scene-dot" data-go="3" aria-label="Work"><span>04</span></button>
+      <button class="scene-dot" data-go="4" aria-label="Contact"><span>05</span></button>
+    </nav>
+    <div class="bottom-ui"><span>VANTHIS® — DIGITAL EXPERIENCES, MADE MEMORABLE.</span><div class="scene-controls"><button id="prevScene" aria-label="Previous scene">←</button><span id="sceneCount">01 / 05</span><button id="nextScene" aria-label="Next scene">→</button></div><span>© 2026</span></div>
+    <div class="mobile-hint" id="mobileHint">SWIPE TO MOVE BETWEEN SCENES <span>↔</span></div>
+    <div class="webgl-fallback" id="fallback" hidden>Your browser could not start the 3D experience. Please enable WebGL or use a modern browser.</div>
+  </main>
 
-<script>window.formspree=window.formspree||function(){(formspree.q=formspree.q||[]).push(arguments)};formspree('initForm',{formElement:'#f',formId:'maeodnbb'});</script>
-<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
-<script src="js/main.js"></script></body></html>
+  <script>window.formspree=window.formspree||function(){(formspree.q=formspree.q||[]).push(arguments)};formspree('initForm',{formElement:'#f',formId:'maeodnbb'});</script>
+  <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
